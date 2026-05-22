@@ -1,0 +1,42 @@
+---
+import type { Props } from '@astrojs/starlight/props';
+const { siteTitle, siteTitleHref } = Astro.props as Props;
+---
+
+<span class="site-title-wrap">
+  <a href={siteTitleHref} class="site-title">{siteTitle}</a>
+  <a
+    href="https://www.linkedin.com/in/rakeshwaghela"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="author-byline"
+  >
+    by Rakesh Waghela
+  </a>
+</span>
+
+<style>
+  .site-title-wrap {
+    display: inline-flex;
+    align-items: baseline;
+    gap: .55rem;
+    flex-wrap: wrap;
+  }
+  .site-title {
+    color: var(--sl-color-text-accent);
+    font-weight: 700;
+    font-family: var(--sl-font-display, var(--sl-font));
+    text-decoration: none;
+    font-size: var(--sl-text-h4);
+    letter-spacing: -0.01em;
+  }
+  .site-title:hover { color: var(--sl-color-accent-high); }
+  .author-byline {
+    color: var(--sl-color-gray-3);
+    font-size: var(--sl-text-xs);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .author-byline:hover { color: var(--sl-color-accent); text-decoration: underline; }
+  @media (max-width: 600px) { .author-byline { display: none; } }
+</style>

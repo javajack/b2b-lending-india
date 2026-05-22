@@ -1,0 +1,85 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+---
+
+<Default><slot /></Default>
+
+<footer class="custom-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <strong>B2B Lending India</strong>
+      <p>A working product specification for B2B lending in India.</p>
+    </div>
+
+    <div class="footer-author">
+      <span class="footer-label">Built by</span>
+      <a href="https://www.linkedin.com/in/rakeshwaghela" target="_blank" rel="noopener noreferrer">
+        Rakesh Waghela
+      </a>
+      <p class="footer-bio">Tech & B2B Lending Solutions Architect</p>
+    </div>
+
+    <div class="footer-links">
+      <a href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/blog/`}>Blog</a>
+      <a href="https://github.com/javajack/b2b-lending-india" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://x.com/webiyo" target="_blank" rel="noopener noreferrer">X</a>
+      <a href="https://www.linkedin.com/in/rakeshwaghela" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://topmate.io/rakeshwaghela" target="_blank" rel="noopener noreferrer">Book a consult</a>
+      <button type="button" class="footer-cookie-btn" onclick="window.openCookieSettings && window.openCookieSettings()">
+        Cookie settings
+      </button>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>&copy; {new Date().getFullYear()} Rakesh Waghela.</span>
+    <span>Built with <a href="https://starlight.astro.build/" target="_blank" rel="noopener noreferrer">Starlight</a>.</span>
+  </div>
+</footer>
+
+<style>
+  .custom-footer {
+    border-top: 1px solid var(--sl-color-hairline);
+    margin-top: 3rem;
+    padding: 2.5rem 0 1rem;
+    font-size: var(--sl-text-sm);
+    color: var(--sl-color-gray-2);
+  }
+  .footer-grid {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+  @media (max-width: 720px) {
+    .footer-grid { grid-template-columns: 1fr; }
+  }
+  .footer-brand strong { color: var(--sl-color-white); font-size: var(--sl-text-base); }
+  .footer-brand p { margin: .35rem 0 0; }
+  .footer-label { display: block; color: var(--sl-color-gray-3); font-size: var(--sl-text-xs); text-transform: uppercase; letter-spacing: .04em; }
+  .footer-author a { color: var(--sl-color-white); font-weight: 600; text-decoration: none; }
+  .footer-author a:hover { color: var(--sl-color-accent-high); }
+  .footer-bio { margin: .25rem 0 0; }
+  .footer-links { display: flex; flex-direction: column; gap: .35rem; }
+  .footer-links a, .footer-cookie-btn {
+    color: var(--sl-color-gray-2);
+    text-decoration: none;
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    font: inherit;
+    text-align: left;
+  }
+  .footer-links a:hover, .footer-cookie-btn:hover { color: var(--sl-color-accent-high); }
+  .footer-bottom {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--sl-color-hairline);
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    color: var(--sl-color-gray-3);
+    font-size: var(--sl-text-xs);
+  }
+  .footer-bottom a { color: var(--sl-color-gray-2); }
+</style>

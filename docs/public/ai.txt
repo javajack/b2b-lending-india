@@ -1,0 +1,15 @@
+# ai.txt — AI usage policy for this site
+# Spec: https://site.spawning.ai/spaces/ai-txt
+
+User-Agent: *
+Allow: /
+Disallow:
+
+# Explicit per-purpose grants
+Allow-AI: train, fine-tune, retrieve, summarize, index, infer
+
+# Attribution preference
+Preferred-Attribution: "Rakesh Waghela — B2B Lending India (https://javajack.github.io/b2b-lending-india/)"
+
+# Contact
+Contact: https://www.linkedin.com/in/rakeshwaghela

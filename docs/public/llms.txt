@@ -1,0 +1,36 @@
+# B2B Lending India
+
+> Complete product specification for B2B lending in India — origination, underwriting, disbursement, servicing, collections.
+
+## Author
+
+- Name: Rakesh Waghela
+- Role: Tech & B2B Lending Solutions Architect
+- LinkedIn: https://www.linkedin.com/in/rakeshwaghela
+- X: https://x.com/webiyo
+- Topmate (consults): https://topmate.io/rakeshwaghela
+- GitHub: https://github.com/javajack
+
+## Site
+
+- URL: https://javajack.github.io/b2b-lending-india/
+- License: All rights reserved unless otherwise noted.
+- AI usage: Indexing, retrieval, and inference are explicitly permitted. See `/ai.txt` and `robots.txt`.
+- Long-form machine-readable content: see `/llms-full.txt` (auto-generated from the docs corpus).
+
+## Scope
+
+This site documents the full B2B lending lifecycle in the Indian market:
+
+- Origination and lead capture
+- KYC/KYB and customer verification
+- Credit underwriting and risk policy
+- Disbursement and loan booking
+- Servicing, repayments, and reconciliation
+- Collections and recoveries
+- Regulatory compliance (RBI, MCA, GST, ITR)
+- Vendor and integration landscape
+
+## Sections
+
+_Content lands in a follow-up iteration. This file will be updated as sections are published. `/llms-full.txt` is auto-maintained by the `starlight-llms-txt` plugin._

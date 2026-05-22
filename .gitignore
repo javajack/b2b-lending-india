@@ -1,0 +1,20 @@
+# Per-subproject .gitignore lives in docs/.gitignore.
+# This root ignore only catches OS noise and editor cruft.
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# local env
+.env
+.env.*
+!.env.example
+
+# Stray node_modules at root (shouldn't exist; defensive)
+/node_modules/
+
+# Local Claude Code config (per-machine)
+.claude/

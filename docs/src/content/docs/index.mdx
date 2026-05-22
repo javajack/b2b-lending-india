@@ -1,0 +1,62 @@
+---
+title: B2B Lending India
+description: Complete product specification for B2B lending in India — origination, underwriting, disbursement, servicing, collections. Biased toward SME working-capital, CA/Tally/GST origination, and co-lending.
+template: splash
+hero:
+  tagline: A working spec for B2B lending in India — origination, underwriting, disbursement, servicing, collections. Built for SME working-capital, CA/Tally/GST origination, repeat short-tenure loans, and co-lending with banks/NBFCs.
+  actions:
+    - text: Start with the recommendation
+      link: /b2b-lending-india/15-final-recommendation/
+      icon: right-arrow
+      variant: primary
+    - text: Reading paths by role
+      link: /b2b-lending-india/reading-paths/
+      icon: document
+      variant: secondary
+    - text: GitHub
+      link: https://github.com/javajack/b2b-lending-india
+      icon: github
+      variant: minimal
+---
+
+import { CardGrid, Card, LinkCard } from '@astrojs/starlight/components';
+
+## What this site is
+
+A working, India-specific, implementation-grade blueprint for a B2B lending platform built around four anchor models:
+
+1. **Own-book / managed NBFC lending** — `₹30 crore` initial participation.
+2. **Co-lending with banks and NBFCs** — `₹70 crore+` partner participation.
+3. **LSP and SaaS-platform fee model** — annual platform fees, setup fees, servicing fees.
+4. **SME working-capital, repeat short-tenure** — `₹20 lakh` to `₹50 lakh` tickets, 60–180 days.
+
+Origination wedge: **CA networks, Tally / Zoho Books / GST data, distributor and vendor ecosystems**. Not consumer, not BNPL, not app-only.
+
+## How the spec is organised
+
+<CardGrid>
+  <LinkCard title="1. Business models" href="/b2b-lending-india/01-business-models/" description="Own-book, co-lending, LSP, marketplace, SCF, anchor-led, invoice discounting, white-label, SaaS — money flow, who owns risk, regulatory shape, unit economics." />
+  <LinkCard title="2. Regulatory framework" href="/b2b-lending-india/02-regulatory/" description="RBI Digital Lending, DLG/FLDG, co-lending, KYC/CKYC, AA, asset classification, FPC, IT/cyber, outsourcing, DPDP, compliance calendar." />
+  <LinkCard title="3. Product module map" href="/b2b-lending-india/03-product-modules/" description="A–P — acquisition, application, KYC/KYB, ingestion, underwriting, co-lending, docs, disbursement, LMS, collections, monitoring, accounting, reporting, admin, analytics." />
+  <LinkCard title="4. Integrations and vendors" href="/b2b-lending-india/04-integrations/" description="Bureaus, KYC/KYB, AA, BSA, GST, accounting software, eSign/eStamp, NACH/UPI, comms, FI, fraud, banking — with Indian vendor recommendations." />
+  <LinkCard title="5. Architecture" href="/b2b-lending-india/05-architecture/" description="High-level services, data model, event model, workflow engine, rule engine, security/IAM, audit, data platform." />
+  <LinkCard title="6. Underwriting" href="/b2b-lending-india/06-underwriting/" description="Rule library, bureau/GST/bank-statement/cash-flow/Tally/fraud rules, exposure-pricing-tenure grids, MVP vs advanced scorecard." />
+  <LinkCard title="7. Co-lending deep dive" href="/b2b-lending-india/07-co-lending-deep-dive/" description="Operating model, allocation engine, APIs, settlement, reconciliation, DLG monitoring." />
+  <LinkCard title="8. Vendors — build vs buy" href="/b2b-lending-india/08-vendors-build-vs-buy/" description="Lentra, M2P Finflux, Finezza, CloudBankin, Roopya, Decimal, Biz2X, Perfios, Yubi, CredAble, Veefin — what to buy, what to build." />
+  <LinkCard title="9. Operations and team" href="/b2b-lending-india/09-operations-team/" description="Org design, headcount by AUM, tools, KPIs, failure modes." />
+  <LinkCard title="10. Unit economics" href="/b2b-lending-india/10-unit-economics/" description="Three scenarios — ₹30Cr own, ₹100Cr blended, ₹330Cr blended. Sensitivity to NPA, fees, cost of funds." />
+  <LinkCard title="11. Risk register" href="/b2b-lending-india/11-risk-register/" description="25 risks with controls, early-warning signals, system features." />
+  <LinkCard title="12. MVP roadmap" href="/b2b-lending-india/12-roadmap/" description="Phases 0–7 from compliance design to scale automation." />
+  <LinkCard title="13. Implementation backlog" href="/b2b-lending-india/13-backlog/" description="21 engineering epics, user stories, APIs, edge cases, acceptance criteria." />
+  <LinkCard title="14. Tech stack" href="/b2b-lending-india/14-tech-stack/" description="Java/Spring Boot/PostgreSQL bias — services, data, workflow, rules, infra, security." />
+  <LinkCard title="15. Final recommendation" href="/b2b-lending-india/15-final-recommendation/" description="The blunt answer — wedge, model, 90-day plan, 12-month roadmap, fatal mistakes." />
+</CardGrid>
+
+## Who should read which section
+
+Each role has a recommended path through the spec — see **[Reading paths](/b2b-lending-india/reading-paths/)**.
+
+## Author
+
+By **Rakesh Waghela** — Tech and B2B Lending Solutions Architect.
+[LinkedIn](https://www.linkedin.com/in/rakeshwaghela) · [X](https://x.com/webiyo) · [Book a consultation](https://topmate.io/rakeshwaghela)

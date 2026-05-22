@@ -1,0 +1,32 @@
+/* B2B Lending India — brand tokens (placeholder navy + teal; trivial to swap) */
+:root {
+  --sl-font: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --sl-font-display: 'Space Grotesk Variable', 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Dark theme accents */
+:root[data-theme='dark'] {
+  --sl-color-accent-low: #0d2840;
+  --sl-color-accent: #2563eb;
+  --sl-color-accent-high: #93c5fd;
+  --sl-color-text-accent: #93c5fd;
+}
+
+/* Light theme accents */
+:root[data-theme='light'] {
+  --sl-color-accent-low: #dbeafe;
+  --sl-color-accent: #1d4ed8;
+  --sl-color-accent-high: #1e3a8a;
+  --sl-color-text-accent: #1d4ed8;
+}
+
+/* Display headings use Space Grotesk */
+h1, h2, h3, .sl-heading {
+  font-family: var(--sl-font-display);
+  letter-spacing: -0.015em;
+}
+
+/* Slightly tighter content prose */
+.sl-markdown-content {
+  line-height: 1.7;
+}
