@@ -78,6 +78,8 @@ export default defineConfig({
         { label: 'Start here', items: [
           { label: 'Overview', slug: 'index' },
           { label: 'Reading paths', slug: 'reading-paths' },
+          { label: 'Glossary', slug: 'glossary' },
+          { label: 'Caveats & limitations', slug: 'caveats-and-limitations' },
         ]},
         { label: '1. Business models', collapsed: true, items: [{ autogenerate: { directory: '01-business-models' } }] },
         { label: '2. Regulatory framework', collapsed: true, items: [{ autogenerate: { directory: '02-regulatory' } }] },
