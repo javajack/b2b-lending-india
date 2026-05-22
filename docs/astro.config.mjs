@@ -96,6 +96,9 @@ export default defineConfig({
         { label: '13. Implementation backlog', collapsed: true, items: [{ autogenerate: { directory: '13-backlog' } }] },
         { label: '14. Tech stack', collapsed: true, items: [{ autogenerate: { directory: '14-tech-stack' } }] },
         { label: '15. Final recommendation', collapsed: false, items: [{ autogenerate: { directory: '15-final-recommendation' } }] },
+        { label: '16. Client diligence and suitability', collapsed: true, items: [{ autogenerate: { directory: '16-client-diligence' } }] },
+        { label: '17. Recovery and resolution', collapsed: true, items: [{ autogenerate: { directory: '17-recovery' } }] },
+        { label: '18. LOS + LMS deep-dive', collapsed: true, items: [{ autogenerate: { directory: '18-los-lms-deep-dive' } }] },
       ],
 
       head: [
